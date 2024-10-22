@@ -1,0 +1,3 @@
+Bias in AI algorithms: AI models may reflect biases present in training datasets, which could lead to unequal treatment of minority groups (Obermeyer et al., 2019).
+Patient privacy concerns: Handling sensitive medical information necessitates strict adherence to data protection protocols such as the Health Insurance Portability and Accountability Act (HIPAA).
+Over-reliance on AI by doctors: There is a risk that doctors may become overly dependent on AI diagnostics, potentially undermining their own clinical judgment (Parikh et al., 2019).
