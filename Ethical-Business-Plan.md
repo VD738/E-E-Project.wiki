@@ -40,20 +40,26 @@ As we embark on this journey, several critical questions will guide our strategi
 **C.2 Metrics**
 To measure our success, we will employ the following metrics:
 
-1. **Accuracy Metric:** This will be evaluated through rigorous clinical trials, utilizing CareSphere’s AI on over 10,000 patient cases to ensure robustness and reliability (Esteva et al., 2017).
+1. **Accuracy Metric:** This will be evaluated through rigorous clinical trials, utilizing CareSphere’s AI on over 10,000 patient cases to ensure robustness and reliability (Esteva et al., 2017). We will report accuracy rates segmented by demographic factors such as age, gender, and ethnicity to ensure equitable performance.
 
-2. **Partnership Metric:** The number of hospitals successfully onboarded and actively using the AI tool will serve as a key indicator of our collaborative impact within the healthcare sector.
+2. **Partnership Metric:** The number of hospitals successfully onboarded and actively using the AI tool will serve as a key indicator of our collaborative impact within the healthcare sector. We will also track the engagement level of these hospitals through usage frequency and case submissions.
 
-3. **Patient Outreach Metric:** We will track the total number of patients benefiting from CareSphere’s AI platform to assess our global reach and effectiveness.
+3. **Patient Outreach Metric:** We will track the total number of patients benefiting from CareSphere’s AI platform to assess our global reach and effectiveness. This will include demographics, conditions treated, and satisfaction ratings from patients.
+
+4. **User Satisfaction Metric:** Conduct quarterly surveys of healthcare providers using our AI tool to assess usability, satisfaction, and perceived impact on patient care, aiming for at least an 80% satisfaction rate.
 
 **C.3 Ethical Impacts/Issues**
 As we develop our AI tools, several ethical impacts and issues must be addressed:
 
 1. **Bias in AI Algorithms:** There is a significant risk that AI models may reflect biases present in their training datasets, leading to unequal treatment of minority groups (Obermeyer et al., 2019). This potential disparity could exacerbate existing healthcare inequalities.
 
-2. **Patient Privacy Concerns:** Given the sensitive nature of medical information, we must adhere strictly to data protection protocols, including the Health Insurance Portability and Accountability Act (HIPAA), to safeguard patient privacy.
+2. **Patient Privacy Concerns:** Given the sensitive nature of medical information, we must adhere strictly to data protection protocols, including the Health Insurance Portability and Accountability Act (HIPAA), to safeguard patient privacy. We will also explore the implications of data sharing agreements, particularly in multi-institutional partnerships.
 
-3. **Over-reliance on AI by Doctors:** There exists a risk that healthcare professionals may become overly dependent on AI diagnostics, which could undermine their clinical judgment and decision-making capabilities (Parikh et al., 2019).
+3. **Over-reliance on AI by Doctors:** There exists a risk that healthcare professionals may become overly dependent on AI diagnostics, which could undermine their clinical judgment and decision-making capabilities (Parikh et al., 2019). We need to emphasize the complementary role of AI in healthcare.
+
+4. **Informed Consent:** Patients must be fully informed about how their data will be used and the role of AI in their diagnostics. Ensuring transparency is crucial for maintaining trust.
+
+5. **Impact on Employment:** The introduction of AI in healthcare may create concerns about job displacement among healthcare workers. Addressing these concerns will be critical to maintaining staff morale and patient care quality.
 
 **C.4 Ethical Safeguards**
 To address these ethical concerns, CareSphere will implement several safeguards:
