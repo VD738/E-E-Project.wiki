@@ -1,4 +1,4 @@
-# **Company Name:** BioNexus Medical
+## **Company Name:** BioNexus Medical
 
 ### **Long-Term Vision Statement**
 
