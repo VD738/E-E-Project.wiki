@@ -1,3 +1,1 @@
-Accuracy Metric: Evaluated by clinical trials using CareSphere’s AI on over 10,000 patient cases (Esteva et al., 2017).
-Partnership Metric: Number of hospitals onboarded and actively using the AI tool.
-Patient Outreach Metric: Total number of patients benefiting from CareSphere’s AI platform.
+To evaluate our success, we will use various metrics. The accuracy metric will be assessed through clinical trials involving CareSphere’s AI on over 10,000 patient cases (Esteva et al., 2017). The partnership metric will reflect the number of hospitals that have been onboarded and are actively using the AI tool. Additionally, our patient outreach metric will track the total number of patients benefiting from CareSphere’s AI platform.
