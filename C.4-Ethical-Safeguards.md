@@ -1,0 +1,3 @@
+Bias Mitigation: To prevent biases, we will use diverse datasets for AI model training, regularly audit models for bias, and ensure fair performance across various demographic groups (Buolamwini & Gebru, 2018).
+Patient Data Protection: We will implement encryption, anonymization techniques, and comply with HIPAA guidelines to protect patient data. Additionally, multi-layered security protocols will safeguard sensitive information (HIPAA Journal, 2022).
+Supporting Clinical Judgment: CareSphere will provide extensive training for physicians on using AI as a supportive tool, not a substitute for human expertise. Encouraging human oversight in all final diagnostic decisions ensures AI remains an aid, not a replacement (Jha & Topol, 2016).
