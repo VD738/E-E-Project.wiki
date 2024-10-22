@@ -1,4 +1,4 @@
-**B. Long-Term Vision Statement**
+**Long-Term Vision Statement**
 **Goals:**
 Over the next 3-5 years, CareSphere aims to revolutionize medical diagnostics through the development of AI-driven tools designed to enhance the accuracy of patient assessments. Our goal is to harness cutting-edge technology to empower healthcare professionals, enabling them to make reliable decisions that significantly improve patient outcomes globally. We envision a future where diagnostic errors are drastically reduced, and early disease detection becomes a standard practice, ultimately leading to enhanced public health.
 
@@ -18,22 +18,18 @@ As we embark on this journey, several critical questions will guide our strategi
 3. **Data Security and Privacy:** What safeguards can we implement to ensure data security and privacy while responsibly utilizing sensitive patient information?
 
 
-**C. Strategy with Ethical Impacts and Ethical Safeguards**
+**Strategy with Ethical Impacts and Ethical Safeguards**
 
 **C.1 OKRs (Objectives and Key Results)**
 
-**Objective 1:** 
-1a. Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
+1. **Objective 1:** Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
+**Key Result 1:** Develop and train AI models using diverse and representative datasets that reflect a wide range of demographic and clinical conditions.
 
-1b. **Key Result 1:** Develop and train AI models using diverse and representative datasets that reflect a wide range of demographic and clinical conditions.
+2. **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
+**Key Result 2:** Create a comprehensive onboarding strategy for hospitals, which includes customized AI integration processes and specialized physician training programs.
 
-2a. **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
-
-2b. **Key Result 2:** Create a comprehensive onboarding strategy for hospitals, which includes customized AI integration processes and specialized physician training programs.
-
-3a. **Objective 3:** Expand our reach globally to serve over 1 million patients by the fifth year.
-
-3b. **Key Result 3:** Collaborate with local healthcare providers to adapt the AI tools to meet regional needs and comply with local regulations.
+3. **Objective 3:** Expand our reach globally to serve over 1 million patients by the fifth year.
+**Key Result 3:** Collaborate with local healthcare providers to adapt the AI tools to meet regional needs and comply with local regulations.
 
 
 **C.2 Metrics**
