@@ -1,7 +1,5 @@
-Welcome to BioNexus Medical!
+## Welcome to BioNexus Medical!
 
-Item 1: Ethical Business Plan
-
-Item 2:
-
-Item 3: 
+### Item 1: Ethical Business Plan
+### Item 2:
+### Item 3: 
