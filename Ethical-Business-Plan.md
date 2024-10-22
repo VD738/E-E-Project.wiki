@@ -11,16 +11,18 @@ At CareSphere, our mission is to empower healthcare professionals by providing t
 **Key Questions:**
 As we embark on this journey, several critical questions will guide our strategic considerations:
 
-**Integration of AI in Medical Practice:** How can we integrate AI into the medical field without compromising the essential trust that exists between doctors and patients?
+1. **Integration of AI in Medical Practice:** How can we integrate AI into the medical field without compromising the essential trust that exists between doctors and patients?
 
-**Mitigating Algorithmic Biases:** What measures can we take to identify and mitigate algorithmic biases, ensuring that our AI tools deliver fair and accurate diagnoses across diverse populations?
+2. **Mitigating Algorithmic Biases:** What measures can we take to identify and mitigate algorithmic biases, ensuring that our AI tools deliver fair and accurate diagnoses across diverse populations?
 
-**Data Security and Privacy:** What safeguards can we implement to ensure data security and privacy while responsibly utilizing sensitive patient information?
+3. **Data Security and Privacy:** What safeguards can we implement to ensure data security and privacy while responsibly utilizing sensitive patient information?
 
 
 **C. Strategy with Ethical Impacts and Ethical Safeguards**
+
 **C.1 OKRs (Objectives and Key Results)**
-**Objective 1: **Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
+
+**Objective 1:** Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
 
 **Key Result 1:** Develop and train AI models using diverse and representative datasets that reflect a wide range of demographic and clinical conditions.
 **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
