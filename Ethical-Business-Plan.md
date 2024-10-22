@@ -23,12 +23,15 @@ As we embark on this journey, several critical questions will guide our strategi
 **C.1 OKRs (Objectives and Key Results)**
 
 1. **Objective 1:** Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
+
 **Key Result 1:** Develop and train AI models using diverse and representative datasets that reflect a wide range of demographic and clinical conditions.
 
 2. **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
+
 **Key Result 2:** Create a comprehensive onboarding strategy for hospitals, which includes customized AI integration processes and specialized physician training programs.
 
 3. **Objective 3:** Expand our reach globally to serve over 1 million patients by the fifth year.
+
 **Key Result 3:** Collaborate with local healthcare providers to adapt the AI tools to meet regional needs and comply with local regulations.
 
 
