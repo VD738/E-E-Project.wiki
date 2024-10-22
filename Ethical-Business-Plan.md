@@ -24,25 +24,25 @@ As we embark on this journey, several critical questions will guide our strategi
 
 **C.1 OKRs (Objectives and Key Results)**
 
-1. **Objective 1:** Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
+1.C.1. **Objective 1:** Achieve a diagnostic accuracy rate of 95% through the development of advanced AI models within three years.
 
 Key Result 1: Develop and train AI models using diverse and representative datasets that reflect a wide range of demographic and clinical conditions. This includes sourcing data from various geographic regions, ethnic backgrounds, and clinical histories to ensure the AI’s ability to recognize and interpret a variety of presentations. By prioritizing inclusivity in our data collection, we aim to create models that are robust and applicable across different patient populations.
 
 Key Result 2: Conduct at least three independent clinical trials to validate model accuracy across different patient demographics. These trials will include rigorous testing protocols to compare AI diagnostics against established benchmarks, ensuring comprehensive evaluation. By engaging independent researchers, we will bolster the credibility of our findings and provide transparency about the AI’s performance.
 
-2. **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
+1.C.2. **Objective 2:** Establish partnerships with 50 major hospitals within the first three years.
 
 Key Result 1: Create a comprehensive onboarding strategy for hospitals, which includes customized AI integration processes and specialized physician training programs. This strategy will involve assessing each hospital’s existing infrastructure and workflows to tailor the integration process effectively. We will also provide extensive training resources, including online modules, hands-on workshops, and mentorship opportunities, to ensure that staff feel confident using the AI tools.
 
 Key Result 2: Achieve a 75% satisfaction rate from hospital staff participating in training programs, measured through post-training surveys. By gathering detailed feedback on training effectiveness, we will continually refine our approach and ensure that the education provided meets the real-world needs of healthcare professionals. Satisfaction metrics will be complemented by qualitative interviews to capture the nuances of user experiences.
 
-3. **Objective 3:** Expand our reach globally to serve over 1 million patients by the fifth year.
+1.C.3. **Objective 3:** Expand our reach globally to serve over 1 million patients by the fifth year.
 
 Key Result 1: Collaborate with local healthcare providers to adapt the AI tools to meet regional needs and comply with local regulations. We will work closely with regional health authorities and providers to understand specific healthcare challenges, ensuring that our tools are culturally relevant and legally compliant. This localized approach will enhance the effectiveness of our AI solutions in diverse healthcare systems.
 
 Key Result 2: Develop at least two case studies per region highlighting the impact of AI on patient outcomes and satisfaction. By documenting success stories and challenges faced in different regions, we can demonstrate the tangible benefits of our technology. These case studies will serve as educational resources for other healthcare organizations looking to implement AI solutions, thereby driving further adoption.
 
-4. **Objective 4:** Ensure continuous improvement and adaptability of AI models based on user feedback and emerging healthcare trends.
+1.C.4. **Objective 4:** Ensure continuous improvement and adaptability of AI models based on user feedback and emerging healthcare trends.
 
 Key Result 1: Implement a feedback loop with healthcare professionals to identify areas for improvement, targeting a minimum of 200 feedback submissions per quarter. This will involve creating a user-friendly feedback platform where healthcare providers can easily share their experiences and suggestions. We will also conduct regular focus groups to dive deeper into user needs and evolving challenges in clinical settings.
 
