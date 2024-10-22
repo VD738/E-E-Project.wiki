@@ -75,7 +75,7 @@ As we develop our AI tools, several ethical impacts and issues must be addressed
 
 **Ethical Risk Impact Table**
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-56c1e840-7fff-179f-8783-245f1c461d98"><p dir="ltr" style="line-height:2.4;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Expected Ethical Impact Risk Table:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-56c1e840-7fff-179f-8783-245f1c461d98"><p dir="ltr" style="line-height:2.4;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
 -- | -- | -- | -- | --
 Patients | Low | High | Mid | High
