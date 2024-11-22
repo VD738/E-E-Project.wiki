@@ -5,4 +5,4 @@
 ### Item 3: Ethical Policy
 
 Youtube Video: https://youtu.be/IPMvQ-MgtZE
-Reference Youtube Video: https://youtu.be/gc1PvPi8qfw
+Reference Youtube Video: #  https://youtu.be/gc1PvPi8qfw
