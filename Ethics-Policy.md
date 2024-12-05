@@ -20,17 +20,17 @@ We are committed to mitigating the risks of bias in AI. BioNexus Medical uses di
 
 To ensure that BioNexus Medical maintains its commitment to ethical AI development, patient care, and data privacy, we propose an Ethics Board comprising five distinguished experts from various fields of AI, healthcare, and ethics. These individuals will provide oversight and guidance on how our tools are developed and deployed, ensuring alignment with the highest ethical standards:
 
-### Virginia Dignum (AI Ethics and Governance Expert):
+### 1. Virginia Dignum (AI Ethics and Governance Expert):
 Virginia Dignum is a professor of responsible AI at Umeå University. She has a wealth of expertise in AI ethics and governance, and her work focuses on creating frameworks for ethical and transparent AI. As a member of the Ethics Board, she will guide the development of governance policies to ensure that our AI systems are fair, accountable, and transparent, helping navigate the complexities of AI regulation and compliance with global standards.
 
-### Ruth Faden (Bioethics and Public Health Expert):
+### 2. Ruth Faden (Bioethics and Public Health Expert):
 Ruth Faden is the founder of the Berman Institute of Bioethics at Johns Hopkins University. She has deep experience in bioethics, public health, and patient-centered care. Her expertise will ensure that BioNexus Medical's AI solutions align with the highest ethical standards in patient care and address the ethical challenges in using patient data, including privacy and autonomy, in a healthcare context.
 
-### Luciano Floridi (Philosopher of Information and Ethics):
+### 3. Luciano Floridi (Philosopher of Information and Ethics):
 Luciano Floridi is a philosopher specializing in the ethics of information and AI's moral implications. He has significantly influenced discussions on digital ethics and emerging technologies. His role will focus on ensuring that BioNexus Medical’s AI systems contribute positively to healthcare while aligning with societal values. His expertise will ensure that our AI tools are developed with the moral responsibilities of technology deployment in mind.
 
-### Ziad Obermeyer (AI and Healthcare Researcher):
+### 4. Ziad Obermeyer (AI and Healthcare Researcher):
 Ziad Obermeyer is a physician and researcher at UC Berkeley, specializing in the use of machine learning in healthcare. His research addresses potential biases in healthcare algorithms. He will provide critical guidance in mitigating demographic and racial biases in our AI models, ensuring that our solutions deliver equitable care to all patients, regardless of background.
 
-### Sandra Wachter (AI and Data Ethics Lawyer):
+### 5. Sandra Wachter (AI and Data Ethics Lawyer):
 Sandra Wachter is a professor of technology and regulation at the University of Oxford, with expertise in data protection law and AI regulation. She will ensure that BioNexus Medical adheres to legal frameworks such as GDPR, HIPAA, and other data protection regulations. Sandra’s guidance will guarantee that our patient data handling processes meet the highest legal and ethical standards, prioritizing data privacy and patient rights.
