@@ -1,12 +1,26 @@
 ### Core Values
-BioNexus Medical's core values include transparency, ethical AI development, patient-centered care, and relentless innovation. We are dedicated to ensuring that every AI-driven diagnostic tool we create is precise, unbiased, and ethically sound. We believe in the fundamental importance of trust between healthcare professionals, patients, and technology. At BioNexus Medical, maintaining that trust through continuous refinement of our AI models, fostering open communication with stakeholders, and upholding the highest standards of ethical responsibility are at the forefront of everything we do. Our commitment to transparency ensures that healthcare providers fully understand the tools they use, while our focus on innovation drives us to push boundaries in diagnostic technology for better patient care.
+At BioNexus Medical, our core values reflect our commitment to the responsible use of artificial intelligence in healthcare. We focus on transparency, ethical AI development, patient-centered care, and continuous innovation. These values drive every aspect of our operations and guide the creation of AI-driven diagnostic tools that are not only precise but also ethically sound and unbiased.
+
+* Transparency: We are committed to providing healthcare professionals with clear insights into how AI recommendations are made, ensuring that they fully understand the tools they are using. This transparency also extends to how we engage with patients, making sure they are informed about how AI is integrated into their care.
+
+* Ethical AI Development: We strive to create AI systems that are designed to be accountable, interpretable, and aligned with ethical standards. Our algorithms are developed with fairness in mind, ensuring that they work for all demographics without introducing harmful biases.
+
+* Patient-Centered Care: The patient is at the heart of everything we do. Our AI solutions are intended to assist healthcare professionals, enhancing their diagnostic abilities while ensuring that patients’ needs are prioritized and their privacy is protected.
+
+* Relentless Innovation: We embrace the transformative potential of AI and are dedicated to pushing the boundaries of what is possible in medical diagnostics. Our commitment to continuous innovation means that we are always looking for ways to refine our tools, improving their accuracy and impact on patient care.
 
 ### Motivation
-Our team’s motivation is rooted in a shared recognition of the current gaps in healthcare diagnostics, particularly the inefficiencies and delays that can lead to negative patient outcomes. Many of us have either personally experienced or witnessed diagnostic errors or delays that could have been avoided with more precise tools. These experiences have inspired us to develop AI solutions capable of delivering timely, accurate assistance to healthcare professionals. While we are driven by the potential to revolutionize diagnostics, we are also acutely aware of the ethical challenges that AI introduces—such as the risks of bias or breaches in patient privacy. Our motivation is deeply intertwined with our responsibility to protect patient welfare while advancing AI technology, ensuring that our innovations do not compromise ethical standards.
+The motivation behind BioNexus Medical stems from a shared recognition of the challenges inherent in healthcare diagnostics, particularly the prevalence of diagnostic errors and delays that can have serious consequences for patient outcomes. Many of our team members have either experienced or witnessed the negative impacts of diagnostic errors firsthand, which has fueled our drive to create AI solutions that support healthcare professionals in delivering more accurate, timely, and effective care.
+
+However, we are fully aware of the ethical challenges that come with implementing AI in healthcare, including the risks of bias, security breaches, and potential over-reliance on technology. These concerns underscore our commitment to developing AI tools that are not only innovative but also ethically responsible. We are driven to address these challenges by prioritizing patient welfare and ensuring that our technologies complement, rather than replace, the expertise of healthcare professionals. Our team’s motivation is rooted in a sense of responsibility: to make a tangible difference in healthcare while maintaining the highest ethical standards.
 
 ### Summary
-The cultural policy of BioNexus Medical is grounded in three guiding principles: "Ethical AI, Patient-First Care, and Continuous Innovation." We believe that technology should serve humanity, not replace it, and we are steadfast in our commitment to developing AI that supports healthcare professionals while safeguarding the well-being of patients. Every aspect of our work is informed by this commitment, whether it involves enhancing diagnostic accuracy, safeguarding patient data, or ensuring equitable access to our solutions. Continuous innovation fuels our progress, while ethical AI development and a patient-first approach remain at the core of our mission.
-
+1. Ethical
+1. Patient-first
+1. Transparent
+1. Innovative
+1. Inclusive
+1. Secure
 
 
 
