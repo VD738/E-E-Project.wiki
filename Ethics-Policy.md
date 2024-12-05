@@ -1,4 +1,4 @@
-## Core Items:
+## Core Items
 
 **1. Ethical AI Development:** BioNexus Medical is dedicated to developing AI tools that are not only innovative but also ethical. Our algorithms are designed to be transparent, interpretable, and fair. We focus on ensuring that AI recommendations are easily understood by healthcare professionals, allowing them to make informed decisions. Ethical AI is an ongoing process, and we are committed to continuously refining our models to ensure they support clinical expertise rather than replacing it.
 
@@ -12,7 +12,7 @@
 
 ***
 
-## Board of Ethics:
+## Board of Ethics
 To ensure that BioNexus Medical maintains its commitment to ethical AI development, patient care, and data privacy, we propose an Ethics Board comprising three distinguished experts from various fields of AI, healthcare, and ethics. These individuals will provide oversight and guidance on how our tools are developed and deployed, ensuring alignment with the highest ethical standards:
 
 **1. Virginia Dignum (AI Ethics and Governance Expert):** Virginia Dignum is a professor of responsible AI at Umeå University. She has a wealth of expertise in AI ethics and governance, and her work focuses on creating frameworks for ethical and transparent AI. As a member of the Ethics Board, she will guide the development of governance policies to ensure that our AI systems are fair, accountable, and transparent, helping navigate the complexities of AI regulation and compliance with global standards.
